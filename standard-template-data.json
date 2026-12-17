@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.18.0",
-    "generatedAt": "2026-12-15T09:56:24.144329352Z",
+    "version": "1.19.0",
+    "generatedAt": "2026-12-17T08:07:39.752675644Z",
     "templateType": "trip_e",
     "propertyId": "92eb7d57-41b5-4c08-87d5-ee4fae681032",
     "homepageId": "9c14180a-7ac4-4e2d-8936-55fa056fda44"
@@ -22,8 +22,8 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 독채 객실이며 단독 데크를 제공하는 J Stay 신규 오픈하였습니다※",
-    "usageGuide": "[공지사항]\n※ 독채 객실이며 단독 데크를 제공하는 J Stay 신규 오픈하였습니다※\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 독채 객실이며 단독 데크를 제공하는 J Stay 신규 오픈하였습니다※\n\n[인원추가정보]\n[연령기준]\n- 성인: 14세 이상\n- 아동: 12개월 이상~14세 미만\n- 유아: 12개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n유아:0~12개월 미만,침구류미제공\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 바베큐 형태: 숯불\n- 제공 구성: 숯, 장갑, 가위, 집게 등\n- 이용 요금: 2인 기준 25,000원 / 1인 추가시 5,000원(1박기준/현장결제)\n- 이용 시간: 제한없음\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 날씨 및 현장 상황에 따라 이용이 제한될 수 있습니다.\n※ 숯불은 직접 점화해 사용하시는 점 참고 부탁드립니다.\n\n[애견동반]\n- 이용 객실: 블루룸, 그린룸\n- 이용 요금: 1마리 무료, 추가 1마리당 10kg 이하 30,000원 / 11kg ~ 30kg 40,000원 / 31kg 이상 50,000원 (1박기준/현장결제)\n- 제한 무게: 제한없음\n- 제한 마릿수: 최대 3마리\n- 애견 비품: 애견 침대, 식기 세트, 미끄럼방지 매트, 2단 계단, 배변 패드 2장, 수건 2장, 물티슈, 돌돌이, 청소기\n※ 사전 문의 부탁드립니다.\n※ 쾌적한 환경 유지를 위해 배변은 즉시 정리 부탁드립니다.\n※ 반려견의 안전과 다른 이용객을 위해 기본적인 관리 및 케어를 부탁드립니다.\n\n[불멍]\n- 이용 객실: 핑크룸, 퍼플룸, 피치룸을 제외한 전 객실\n- 제공 구성: 장작 1망, 마시멜로우\n- 이용 요금: 20,000원(1박기준/현장결제)\n※ 날씨 및 현장 상황에 따라 이용이 제한될 수 있습니다.\n\n[주차장]\n- 주자창 보유\n- 주차 대수: 객실 당 최대 3대\n- 위치: 펜션 앞\n\n[교통편]\n[ 춘천이지만, 가평과 더 가깝습니다 ]\n\n- 가평역 5분  자라섬 4분  남이섬 7분\n- 북한강 바로 앞\n※ 모두 차량 기준\n\n[오시는 길 안내]\n- 경강교를 건너 춘천 방면으로 바로 우회전해주세요.\n- 이마트24에서 약 50m 이동하면 리버문 파란 간판 맞은편 언덕 위에 리하우스가 있습니다.\n\n[뚜벅이 픽업 안내]\n- 조은마트 1인 20,000원 이상 구매 시 리하우스 입퇴실 무료 픽업 가능\n※ 자세한 이용 문의는 조은마트로 부탁드립니다.",
-    "reservationGuide": "※ 독채 객실이며 단독 데크를 제공하는 J Stay 신규 오픈하였습니다※",
+    "usageGuide": "[공지사항]\n※ 독채 객실이며 단독 데크를 제공하는 J Stay 신규 오픈하였습니다※\n※ 기본 양념(소금, 후추, 올리브유 등) 없습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 독채 객실이며 단독 데크를 제공하는 J Stay 신규 오픈하였습니다※\n\n[인원추가정보]\n[연령기준]\n- 성인: 14세 이상\n- 아동: 12개월 이상~14세 미만\n- 유아: 12개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n유아:0~12개월 미만,침구류미제공\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 바베큐 형태: 숯불\n- 제공 구성: 숯, 장갑, 가위, 집게 등\n- 이용 요금: 2인 기준 25,000원 / 1인 추가시 5,000원(1박기준/현장결제)\n- 이용 시간: 제한없음\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 날씨 및 현장 상황에 따라 이용이 제한될 수 있습니다.\n※ 숯불은 직접 점화해 사용하시는 점 참고 부탁드립니다.\n※ 기본 양념(소금, 후추, 올리브유 등) 없습니다.\n\n[애견동반]\n- 이용 객실: 블루룸, 그린룸\n- 이용 요금: 1마리 무료, 추가 1마리당 10kg 이하 30,000원 / 11kg ~ 30kg 40,000원 / 31kg 이상 50,000원 (1박기준/현장결제)\n- 제한 무게: 제한없음\n- 제한 마릿수: 최대 3마리\n- 애견 비품: 애견 침대, 식기 세트, 미끄럼방지 매트, 2단 계단, 배변 패드 2장, 수건 2장, 물티슈, 돌돌이, 청소기\n※ 사전 문의 부탁드립니다.\n※ 쾌적한 환경 유지를 위해 배변은 즉시 정리 부탁드립니다.\n※ 반려견의 안전과 다른 이용객을 위해 기본적인 관리 및 케어를 부탁드립니다.\n\n[불멍]\n- 이용 객실: 핑크룸, 퍼플룸, 피치룸을 제외한 전 객실\n- 제공 구성: 장작 1망, 마시멜로우\n- 이용 요금: 20,000원(1박기준/현장결제)\n※ 날씨 및 현장 상황에 따라 이용이 제한될 수 있습니다.\n\n[주차장]\n- 주자창 보유\n- 주차 대수: 객실 당 최대 3대\n- 위치: 펜션 앞\n\n[교통편]\n[ 춘천이지만, 가평과 더 가깝습니다 ]\n\n- 가평역 5분  자라섬 4분  남이섬 7분\n- 북한강 바로 앞\n※ 모두 차량 기준\n\n[오시는 길 안내]\n- 경강교를 건너 춘천 방면으로 바로 우회전해주세요.\n- 이마트24에서 약 50m 이동하면 리버문 파란 간판 맞은편 언덕 위에 리하우스가 있습니다.\n\n[뚜벅이 픽업 안내]\n- 조은마트 1인 20,000원 이상 구매 시 리하우스 입퇴실 무료 픽업 가능\n※ 자세한 이용 문의는 조은마트로 부탁드립니다.",
+    "reservationGuide": "※ 독채 객실이며 단독 데크를 제공하는 J Stay 신규 오픈하였습니다※\n※ 기본 양념(소금, 후추, 올리브유 등) 없습니다.",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "leehouse.kr",
@@ -275,8 +275,8 @@
       {
         "thumbnail": [
           {
-            "id": "6b83bd11-af72-447b-8bab-9731c66098da",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/08/07/hu5MGqCU46Rn.jpg",
+            "id": "01a27924-cf74-7e04-a693-335a324cd5af",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/15/BqE40iIasuYO.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
@@ -1692,7 +1692,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a25f30-9e21-7252-a4a7-1fa9b5a9a66f",
+              "id": "01a27a20-988a-7435-aba4-4ea248f4de3f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/E7VQOqCa9yto.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1702,7 +1702,7 @@
           ],
           "interior": [
             {
-              "id": "01a25f30-9e21-7653-a0db-4b3247f4d3fc",
+              "id": "01a27a20-988a-7469-ae56-2d3f6b21bc9e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/mUgkGozXwYry.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1710,7 +1710,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e21-7e32-b1e3-6baa7baa5d3c",
+              "id": "01a27a20-988a-75c7-9d51-0bbba6fa09a9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/OAq6lI0V12eH.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1718,7 +1718,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e22-731a-bb04-2945e9d65eb8",
+              "id": "01a27a20-988a-75e8-aac1-9e1155144d16",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/INzOu3py9kH0.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1726,7 +1726,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e22-79a4-84fb-1a57cb1b4af8",
+              "id": "01a27a20-988a-7642-8045-0d66585868ab",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/MKbrTuw5q03s.jpg",
               "sortOrder": 12,
               "description": "",
@@ -1734,7 +1734,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e22-7eab-8d91-1676395c79ea",
+              "id": "01a27a20-988a-7717-9238-f91d303bec11",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/7V4uC6zTtwPW.jpg",
               "sortOrder": 13,
               "description": "",
@@ -1742,7 +1742,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e23-74ee-bbde-fd76500e24f9",
+              "id": "01a27a20-988a-774c-bd86-ae692a7878f5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/iCrhy9TwKpe0.jpg",
               "sortOrder": 14,
               "description": "",
@@ -1750,7 +1750,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e23-76f8-ba45-499b1761373b",
+              "id": "01a27a20-988a-77b7-8480-d8bfe00d098c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/QU8tdDLyigCs.jpg",
               "sortOrder": 15,
               "description": "",
@@ -1758,7 +1758,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e23-79c3-84a3-635cc2c3817f",
+              "id": "01a27a20-988a-77d1-afd6-6e5b5e17e380",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/f4USc2t5B0qa.jpg",
               "sortOrder": 16,
               "description": "",
@@ -1766,7 +1766,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e23-7ba2-b20e-14d74226e066",
+              "id": "01a27a20-988a-7832-b4de-6d4a4f9696ea",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/FzmXCyu0irI9.jpg",
               "sortOrder": 17,
               "description": "",
@@ -1774,7 +1774,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e23-7db6-bef4-f9400d9ec155",
+              "id": "01a27a20-988a-784a-8cb8-7e1e5479ae86",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/aE7km1KiOURN.jpg",
               "sortOrder": 18,
               "description": "",
@@ -1782,7 +1782,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e24-7058-9040-a596ac49a7bf",
+              "id": "01a27a20-988a-78af-9b27-9626deaae7fe",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/PnK4RsiQtgAz.jpg",
               "sortOrder": 19,
               "description": "",
@@ -1790,7 +1790,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e24-72cd-869b-eb95821094ec",
+              "id": "01a27a20-988a-78ca-b2e6-6e56525428b9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/VZzdQIuc3jPH.jpg",
               "sortOrder": 20,
               "description": "",
@@ -1798,7 +1798,7 @@
               "blockId": null
             },
             {
-              "id": "01a25f30-9e24-74c8-b753-452d6cca37f5",
+              "id": "01a27a20-988a-78ec-aef3-513dcec869d5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/08/07/CJOag1ZDeuIj.jpg",
               "sortOrder": 21,
               "description": "",
