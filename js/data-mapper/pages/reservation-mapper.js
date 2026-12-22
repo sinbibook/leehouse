@@ -104,9 +104,10 @@
     var el = document.querySelector('#reserve .golink a');
     if (el && bookingUrl && bookingUrl !== '#!') {
       el.href = 'javascript:void(0)';
-      el.addEventListener('click', function () {
+      // 다시 매핑돼도 예약창이 여러 개 열리지 않게 쌓지 않고 덮어쓴다
+      el.onclick = function () {
         window.open(bookingUrl, '_blank');
-      });
+      };
     }
   };
 
